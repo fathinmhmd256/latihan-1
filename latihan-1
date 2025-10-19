@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latihan 1</title>
+</head>
+<body>
+  <h1 id="judul">Halo Dunia!</h1>
+  <button id="ubah">Ubah Teks</button>
+
+  <script>
+    const tombol = document.getElementById("ubah");
+    const judul = document.getElementById("judul");
+
+    tombol.addEventListener("click", function() {
+      judul.textContent = "Teks Berhasil Diubah!";
+      judul.style.color = "red";
+    });
+  </script>
+</body>
+</html>
